@@ -1,5 +1,7 @@
 # syncfleet-tui
 
+[![CI](https://github.com/aacero/syncfleet-tui/actions/workflows/ci.yml/badge.svg)](https://github.com/aacero/syncfleet-tui/actions/workflows/ci.yml)
+
 Folder x Machine matrix TUI and CLI manager for n-way Syncthing fleets over the REST API.
 
 > **WARNING — USE AT YOUR OWN RISK**
