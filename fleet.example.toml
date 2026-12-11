@@ -1,0 +1,40 @@
+# Example fleet configuration for syncfleet-tui
+# Copy to ~/.config/syncfleet-tui/fleet.toml and fill in your own hosts/keys.
+
+[[nodes]]
+name = "hub"
+url = "https://hub.tailnet-example.ts.net:8384"
+# Supply api_key directly, via api_key_env, or via api_key_file (e.g. ~/.local/state/syncthing/config.xml)
+api_key_env = "SYNCFLEET_HUB_KEY"
+platform = "linux"          # linux | android | windows
+role = "hub"                # hub | archival | workstation | laptop | mobile
+archival = true             # archival nodes keep a copy of every folder and cannot be unchecked in TUI
+default_path = "~/Sync"
+heavy_path = "/srv/Sync"
+
+[[nodes]]
+name = "workstation"
+display_name = "ws"         # optional shorter column header in TUI / --once
+url = "https://workstation.tailnet-example.ts.net:8384"
+api_key_env = "SYNCFLEET_WORKSTATION_KEY"
+platform = "linux"
+role = "workstation"
+default_path = "~/Sync"
+
+# Example Android device with REST API exposed over Tailscale:
+# [[nodes]]
+# name = "tablet"
+# url = "https://tablet.tailnet-example.ts.net:8384"
+# api_key = "..."
+# platform = "android"
+# role = "mobile"
+# default_path = "/storage/emulated/0/Sync"
+
+# Example Android device using Auto-Accept from the hub (no remote API needed):
+# [[nodes]]
+# name = "phone"
+# device_id = "XXXXXXX-XXXXXXX-XXXXXXX-XXXXXXX-XXXXXXX-XXXXXXX-XXXXXXX-XXXXXXX"
+# platform = "android"
+# role = "mobile"
+# auto_accept_from = "hub"
+# default_path = "/storage/emulated/0/Sync"
