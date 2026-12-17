@@ -1,9 +1,18 @@
-# syncfleet-tui
+<div align="center">
+  <a href="https://aacero.github.io/blog/">
+    <img src="docs/media/la-owl.png" alt="The Lapsed Academic's Workbench" width="200">
+  </a>
 
-[![CI](https://github.com/aacero/syncfleet-tui/actions/workflows/ci.yml/badge.svg)](https://github.com/aacero/syncfleet-tui/actions/workflows/ci.yml)
-[![Blog](https://img.shields.io/badge/Blog-The%20Lapsed%20Academic's%20Workbench-58a6ff)](https://aacero.github.io/blog/)
+  <h1>syncfleet-tui</h1>
 
-Folder x Machine matrix TUI and CLI manager for n-way Syncthing fleets over the REST API.
+  <p>Folder &times; Machine matrix TUI and CLI manager for n-way Syncthing fleets over the REST API.</p>
+
+  <p>
+    <a href="https://github.com/aacero/syncfleet-tui/actions/workflows/ci.yml"><img src="https://github.com/aacero/syncfleet-tui/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3fb950" alt="License: MIT"></a>
+    <a href="https://aacero.github.io/blog/"><img src="https://img.shields.io/badge/Blog-The%20Lapsed%20Academic's%20Workbench-58a6ff" alt="Blog"></a>
+  </p>
+</div>
 
 > **WARNING — USE AT YOUR OWN RISK**
 >
